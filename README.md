@@ -1,5 +1,5 @@
 # Weather-App
-Check it out 
+Try it out 
 [Weather-App](https://akankshachanana1.github.io/Weather-App/)
 
  Enables users to enter a location and obtain real-time weather information for that location, providing the
@@ -17,5 +17,7 @@ Project is created with:
 
 - HTML5
 - CSS3
-- JavaScript 
+- JavaScript
+
+
 
